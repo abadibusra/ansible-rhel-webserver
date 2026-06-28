@@ -1,0 +1,19 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+
+# Ansible
+*.retry
+.ansible/
+
+# Vault-encrypted secrets - if you add any, don't commit unencrypted versions
+*.vault.yml
+secrets.yml
+
+# Real inventory with real hosts/IPs - keep the example, ignore overrides
+inventory.local.ini

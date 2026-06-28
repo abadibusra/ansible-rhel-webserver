@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>{{ ansible_hostname }} - Managed by Ansible</title>
+</head>
+<body>
+  <h1>Welcome to {{ ansible_hostname }}</h1>
+  <p>This page was deployed by Ansible on {{ ansible_date_time.date }}.</p>
+  <p>OS: {{ ansible_distribution }} {{ ansible_distribution_version }}</p>
+</body>
+</html>
